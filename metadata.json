@@ -1,0 +1,6 @@
+{
+  "name": "ARX Media Portfolio",
+  "description": "A premium agency portfolio and lead-generation platform for ARX Media, helping yoga and fitness coaches build personal brands and generate leads via Instagram. Features an interactive 3D particle hero, Reels gallery, Instagram-style DM testimonial carousel, lead capture forms, and a custom reviews moderation system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
